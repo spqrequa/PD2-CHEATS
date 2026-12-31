@@ -1,7 +1,7 @@
 {
     name = "InfiniteAmmo",
     description = "Munición infinita",
-    author = "Tú",
+    author = "spqrequa",
     version = "1.0",
     hooks = {
         {
