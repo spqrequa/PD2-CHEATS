@@ -1,0 +1,12 @@
+{
+    name = "INFINITE_HEALTH",
+    description = "Vida infinita / invulnerable",
+    author = "spqrequa",
+    version = "1.0",
+    hooks = {
+        {
+            path = "main.lua",
+            hook = "main"
+        }
+    }
+}
