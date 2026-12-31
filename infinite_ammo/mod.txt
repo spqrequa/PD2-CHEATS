@@ -1,0 +1,12 @@
+{
+    name = "InfiniteAmmo",
+    description = "Munición infinita",
+    author = "Tú",
+    version = "1.0",
+    hooks = {
+        {
+            path = "main.lua",
+            hook = "main"
+        }
+    }
+}
