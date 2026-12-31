@@ -1,0 +1,12 @@
+{
+    name = "SuperSpeed",
+    description = "Velocidad de movimiento extremadamente rápida",
+    author = "spqrequa",
+    version = "1.0",
+    hooks = {
+        {
+            path = "main.lua",
+            hook = "main"
+        }
+    }
+}
