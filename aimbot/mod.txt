@@ -1,0 +1,12 @@
+{
+    name = "Aimbot",
+    description = "Aimbot",
+    author = "spqrequa",
+    version = "1.0",
+    hooks = {
+        {
+            path = "main.lua",
+            hook = "main"
+        }
+    }
+}
